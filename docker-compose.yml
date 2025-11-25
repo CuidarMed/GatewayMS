@@ -1,16 +1,22 @@
 services:
-
   gatewayms:
     build:
       context: .
       dockerfile: GatewayMS/Dockerfile  
     container_name: gatewayms_api
+    environment:
+      ASPNETCORE_ENVIRONMENT: "Development"
+      ASPNETCORE_URLS: "http://+:8080"
     ports:
-      - "9000:8080"  
+      - "9000:8080"  # Puerto expuesto públicamente
     networks:
       - cuidarmed_new_net
-
-
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 20s
 
 networks:
   cuidarmed_new_net:
