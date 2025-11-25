@@ -1,0 +1,53 @@
+###############################
+# Visual Studio / .NET ignores
+###############################
+
+# Build results
+bin/
+obj/
+out/
+Debug/
+Release/
+
+# Visual Studio cache
+.vs/
+*.user
+*.suo
+*.userprefs
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.log
+
+# Rider / JetBrains
+.idea/
+
+# .NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Publish output
+publish/
+app/publish/
+
+# NuGet
+*.nupkg
+.nuget/
+packages/
+
+# Resharper
+_ReSharper*/
+*.[Rr]esharper
+
+# Azure
+PublishProfiles/
+*.pubxml
+*.azurepubxml
+
+###################################
+# Docker
+###################################
+docker-co

@@ -1,0 +1,17 @@
+services:
+
+  gatewayms:
+    build:
+      context: .
+      dockerfile: GatewayMS/Dockerfile  
+    container_name: gatewayms_api
+    ports:
+      - "9000:8080"  
+    networks:
+      - cuidarmed_new_net
+
+
+
+networks:
+  cuidarmed_new_net:
+    external: true
